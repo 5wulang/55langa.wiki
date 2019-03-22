@@ -2,6 +2,8 @@
 
 ### 地址一：http://www.55lang.xyz（海外永久地址）
 
+## 最新地址：http://2019nr.com
+
 ### 地址二：http://5wulang.com   
 
 ### 地址三：http://www.55langb.com
@@ -13,4 +15,4 @@
 ### 地址六：http://5wlang.xyz
 
 ### 地址七：http://goonr.xyz
-## 更新时间-2019-3-10
+## 更新时间-2019-3-22
